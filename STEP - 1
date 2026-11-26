@@ -1,0 +1,16 @@
+Our Objective: 
+
+Relevance to our major (Energy). Nuclear power is a major low-carbon source of electricity, and Small Modular Reactors (SMRs) are one of the main technologies being developed for future energy systems. 
+
+Problem. Reactor anomalies change the spatial distribution of the neutron flux, but these changes can be small, and the simulations used to train diagnostic models contain Monte Carlo statistical noise. When the effect of an anomaly is close to the noise level, it may no longer be distinguishable. 
+
+Research question. How does Monte Carlo statistical noise limit the ability of a machine learning model to identify the type and magnitude of reactor anomalies from neutron flux maps? 
+----------
+
+Anomaly detection: Feeding simulation outputs (maps) into an ML model to identify anomalies. 
+
+Statistical error: Determining the uncertainty associated with each value, stemming from Monte Carlo methods. 
+
+Noise analysis: Demonstrating how this uncertainty limits the performance of the model. 
+
+
